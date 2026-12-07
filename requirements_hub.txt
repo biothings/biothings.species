@@ -1,2 +1,2 @@
 # species requirements
-biothings[hub] @ git+https://github.com/biothings/biothings.api.git@1.0.x
+biothings[hub] @ git+https://github.com/biothings/biothings.api.git@1.3.x
